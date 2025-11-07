@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "graphQlProject", "graphQlProject.csproj", "{9D24DAC7-785C-ABF3-0ECB-D7CE12F38FAC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9D24DAC7-785C-ABF3-0ECB-D7CE12F38FAC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D24DAC7-785C-ABF3-0ECB-D7CE12F38FAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D24DAC7-785C-ABF3-0ECB-D7CE12F38FAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D24DAC7-785C-ABF3-0ECB-D7CE12F38FAC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AB4F8F30-51C8-4E58-AE63-6B4DA1571A83}
+	EndGlobalSection
+EndGlobal
