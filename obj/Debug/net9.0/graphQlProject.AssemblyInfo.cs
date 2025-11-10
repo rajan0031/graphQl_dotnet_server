@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("graphQlProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+60577dcac685ec4c80b04d6f45f60cd3f6e7b81f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a525ab59ecbf2969ad7cabab0e143ac0c27cb235")]
 [assembly: System.Reflection.AssemblyProductAttribute("graphQlProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("graphQlProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

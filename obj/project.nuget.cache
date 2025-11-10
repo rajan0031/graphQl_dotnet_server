@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "TbDSBcJsitI=",
+  "dgSpecHash": "6yrWTcIhPCM=",
   "success": true,
-  "projectFilePath": "C:\\Users\\2403951\\OneDrive - Cognizant\\Desktop\\cognizant\\graphQlProject\\graphQlProject.csproj",
+  "projectFilePath": "C:\\Users\\2403951\\OneDrive - Cognizant\\Desktop\\cognizant\\graphQlProject_01\\graphQlProject.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\2403951\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\2403951\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

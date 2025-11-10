@@ -5034,11 +5034,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\2403951\\OneDrive - Cognizant\\Desktop\\cognizant\\graphQlProject\\graphQlProject.csproj",
+      "projectUniqueName": "C:\\Users\\2403951\\OneDrive - Cognizant\\Desktop\\cognizant\\graphQlProject_01\\graphQlProject.csproj",
       "projectName": "graphQlProject",
-      "projectPath": "C:\\Users\\2403951\\OneDrive - Cognizant\\Desktop\\cognizant\\graphQlProject\\graphQlProject.csproj",
+      "projectPath": "C:\\Users\\2403951\\OneDrive - Cognizant\\Desktop\\cognizant\\graphQlProject_01\\graphQlProject.csproj",
       "packagesPath": "C:\\Users\\2403951\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\2403951\\OneDrive - Cognizant\\Desktop\\cognizant\\graphQlProject\\obj\\",
+      "outputPath": "C:\\Users\\2403951\\OneDrive - Cognizant\\Desktop\\cognizant\\graphQlProject_01\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\2403951\\AppData\\Roaming\\NuGet\\NuGet.Config"
